@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_search"
+        android:icon="@drawable/ic_search"
+        android:title="@string/search"
+        app:showAsAction="ifRoom|collapseActionView"
+        app:actionViewClass="androidx.appcompat.widget.SearchView"/>
+
+    <item
+        android:id="@+id/action_filter"
+        android:icon="@drawable/ic_filter"
+        android:title="@string/filter"
+        app:showAsAction="ifRoom"/>
+
+    <item
+        android:id="@+id/action_sort"
+        android:icon="@drawable/ic_sort"
+        android:title="@string/sort"
+        app:showAsAction="ifRoom"/>
+
+    <item
+        android:id="@+id/action_sort_amount_asc"
+        android:title="@string/sort_amount_asc"
+        app:showAsAction="never"/>
+
+    <item
+        android:id="@+id/action_sort_amount_desc"
+        android:title="@string/sort_amount_desc"
+        app:showAsAction="never"/>
+
+    <item
+        android:id="@+id/action_sort_date_asc"
+        android:title="@string/sort_date_asc"
+        app:showAsAction="never"/>
+
+    <item
+        android:id="@+id/action_sort_date_desc"
+        android:title="@string/sort_date_desc"
+        app:showAsAction="never"/>
+
+    <item
+        android:id="@+id/action_sort_category"
+        android:title="@string/sort_category"
+        app:showAsAction="never"/>
+</menu>

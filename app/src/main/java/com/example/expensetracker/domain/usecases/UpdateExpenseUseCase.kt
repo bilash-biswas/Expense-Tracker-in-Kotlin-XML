@@ -1,0 +1,9 @@
+package com.example.expensetracker.domain.usecases
+
+import com.example.expensetracker.domain.model.Expense
+import com.example.expensetracker.domain.repositories.ExpenseRepository
+import javax.inject.Inject
+
+class UpdateExpenseUseCase @Inject constructor(private val repository: ExpenseRepository) {
+    suspend operator fun invoke(expense: Expense) = repository.updateExpense(expense)
+}

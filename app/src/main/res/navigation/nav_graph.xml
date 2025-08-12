@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/expensesListFragment2">
+
+    <fragment
+        android:id="@+id/addExpenseFragment"
+        android:name="com.example.expensetracker.presentation.ui.addexpense.AddExpenseFragment">
+
+        <argument
+            android:name="expenseToEdit"
+            app:argType="com.example.expensetracker.domain.model.Expense"
+            app:nullable="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/expensesListFragment2"
+        android:name="com.example.expensetracker.presentation.ui.expenseslist.ExpensesListFragment" >
+        <action
+            android:id="@+id/action_expensesListFragment2_to_addExpenseFragment"
+            app:destination="@id/addExpenseFragment" />
+        <action
+            android:id="@+id/action_expensesListFragment_to_filterFragment"
+            app:destination="@id/expenseFilterBottomSheet">
+            <argument
+                android:name="filter"
+                app:argType="com.example.expensetracker.domain.model.ExpenseFilter" />
+        </action>
+        <action
+            android:id="@+id/action_expensesListFragment2_to_expenseFilterBottomSheet"
+            app:destination="@id/expenseFilterBottomSheet" />
+    </fragment>
+    <dialog
+        android:id="@+id/expenseFilterBottomSheet"
+        android:name="com.example.expensetracker.presentation.ui.filter.ExpenseFilterBottomSheet"
+        android:label="ExpenseFilterBottomSheet" />
+
+</navigation>
